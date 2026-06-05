@@ -1,0 +1,19 @@
+{
+  "name": "secureauth-demo",
+  "version": "1.0.0",
+  "description": "SecureAuth Demo — Explore Modern Multi-Factor Authentication Methods",
+  "private": true,
+  "scripts": {
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "server": "cd server && npm run dev",
+    "client": "cd client && npm run dev",
+    "install:all": "npm install && cd server && npm install && cd ../client && npm install",
+    "build": "cd client && npm run build"
+  },
+  "keywords": ["mfa", "authentication", "demo", "security"],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
